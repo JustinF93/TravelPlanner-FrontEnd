@@ -1,5 +1,5 @@
 import axios from "axios";
-import { IDestination } from "../types/models";
+import { IDestination } from "../models";
 
 const api = axios.create({
   baseURL: "https://localhost:7297/api", 

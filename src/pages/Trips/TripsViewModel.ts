@@ -1,5 +1,5 @@
-import { ITrip } from "../../types/models";
 import { getTripsByUser, createTrip as createTripApi, updateTrip as updateTripApi, deleteTrip as deleteTripApi } from "../../api/tripApi";
+import { ITrip } from "../../models";
 
 export class TripViewModel implements ITrip {
   tripId?: number = 1;

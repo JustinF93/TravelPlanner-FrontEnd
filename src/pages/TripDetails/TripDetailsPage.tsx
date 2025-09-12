@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useParams, Link as RouterLink } from "react-router-dom";
-import { ITrip, IDestination } from "../../types/models";
+import { ITrip, IDestination } from "../../models";
 import {
   Box,
   Grid,

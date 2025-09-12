@@ -1,4 +1,4 @@
-import { IAccommodation, IActivity, IDestination, ITrip } from "../../types/models";
+import { IAccommodation, IActivity, IDestination, ITrip } from "../../models";
 import { getDestinationsByTripId } from "../../api/destinationsApi";
 import { getTripById } from "../../api/tripApi";
 import { getActivitiesByDestinationIds } from "../../api/activityApi";

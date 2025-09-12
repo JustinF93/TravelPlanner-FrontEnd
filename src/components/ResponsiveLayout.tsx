@@ -24,7 +24,7 @@ import {
   useMediaQuery,
 } from '@mui/material';
 import { Menu as MenuIcon, Home, TravelExplore, AccountCircle, Dashboard, Logout } from '@mui/icons-material';
-import { ITrip } from '../types/models';
+import { ITrip } from '../models';
 
 const drawerWidth = 240;
 

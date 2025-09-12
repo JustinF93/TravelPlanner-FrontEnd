@@ -9,7 +9,7 @@ import {
   useTheme,
 } from "@mui/material";
 import { Edit, Visibility } from "@mui/icons-material";
-import { IActivity } from "../types/models";
+import { IActivity } from "../models";
 
 interface Props {
   activity: IActivity;

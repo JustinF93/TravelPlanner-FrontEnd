@@ -12,8 +12,8 @@ import {
 import HotelIcon from "@mui/icons-material/Hotel";
 import CalendarMonthIcon from "@mui/icons-material/CalendarMonth";
 import LocationOnIcon from "@mui/icons-material/LocationOn";
-import { IAccommodation } from "../types/models";
 import { TripDetailsViewModel } from "../pages/TripDetails/TripDetailsViewModel";
+import { IAccommodation } from "../models";
 
 interface Props {
   destinationId: number;
@@ -121,5 +121,4 @@ const AccommodationCard: React.FC<Props> = ({ destinationId }) => {
     </Box>
   );
 };
-
 export default AccommodationCard;

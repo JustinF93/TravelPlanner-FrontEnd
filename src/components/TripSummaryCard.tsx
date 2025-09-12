@@ -11,8 +11,8 @@ import {
 } from "@mui/material";
 import { CalendarToday, MoreHoriz } from "@mui/icons-material";
 import { useNavigate } from "react-router-dom";
-import { ITrip } from "../types/models";
 import { TripViewModel } from "../pages/Trips/TripsViewModel";
+import { ITrip } from "../models";
 
 interface Props {
   trip: ITrip | TripViewModel;
