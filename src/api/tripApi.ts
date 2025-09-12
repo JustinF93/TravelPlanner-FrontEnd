@@ -1,5 +1,5 @@
 import axios, { AxiosResponse } from "axios";
-import { ITrip } from "../types/models";
+import { ITrip } from "../models";
 
 const api = axios.create({
   baseURL: "https://localhost:7297/api",

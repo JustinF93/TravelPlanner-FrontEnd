@@ -1,5 +1,5 @@
 import axios from "axios";
-import { IActivity } from "../types/models";
+import { IActivity } from "../models";
 
 const api = axios.create({
   baseURL: "https://localhost:7297/api",

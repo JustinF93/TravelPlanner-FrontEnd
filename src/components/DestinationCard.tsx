@@ -11,9 +11,9 @@ import {
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import ActivityCard from "./ActivityCard";
 import AccommodationCard from "./AccommodationCard";
-import { IActivity, IDestination } from "../types/models";
 import { TripDetailsViewModel } from "../pages/TripDetails/TripDetailsViewModel";
 import { useMediaQuery } from "@mui/material";
+import { IActivity, IDestination } from "../models";
 
 interface Props {
   destination: IDestination;
